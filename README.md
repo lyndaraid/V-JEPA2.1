@@ -49,5 +49,15 @@ Le notebook contient aussi les visualisations : courbes d'entraînement, PCA des
 
 - `VJEPA2_1_Moving_MNIST.ipynb` : code, résultats et figures
 - `Rapport_VJEPA2-1.pdf` : rapport complet (27 pages)
+- `Presentation_VJEPA2-1.pptx` : diapositives de la soutenance (15 diapositives)
+- `reference/VJEPA2.1_Mur-Labadia_et_al_2026_arXiv2603.14482.pdf` : article de référence
+
+## Référence
+
+L. Mur-Labadia, M. Muckley, A. Bar, M. Assran, K. Sinha, M. Rabbat, Y. LeCun, N. Ballas, A. Bardes. *V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning*. FAIR at Meta, arXiv:2603.14482, 2026. https://arxiv.org/abs/2603.14482
+
+L'article est redistribué sans modification sous sa licence d'origine, [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Tous les droits restent à ses auteurs.
+
+Données : Moving MNIST, Srivastava et al. (2015), Université de Toronto.
 
 Le code du dossier `src/` et `app/` de V-JEPA 2 appartient à Meta et reste sous sa licence d'origine ; il n'est pas copié ici, le notebook le télécharge.
