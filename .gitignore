@@ -1,0 +1,14 @@
+# Données et poids du modèle : téléchargés par le notebook, trop lourds pour GitHub
+data/
+vjepa_projet/
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Fichiers système
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
